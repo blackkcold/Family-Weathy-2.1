@@ -14,6 +14,14 @@
 
 > For educational scenario modeling only; this is not personalized financial, tax, mortgage or investment advice.
 
+## 在线体验 / Try online
+
+**[打开家庭财务模拟器 / Open the browser simulator](https://blackkcold.github.io/Family-Weathy-2.1/index_split_full_fixed_v9.html)**
+
+不需要下载代码即可尝试。选择「均衡对比」等内置假设，点击「开始计算」，查看买房与租房的中位数路径、P10/P90 区间和压力测试表。
+
+No code download is needed for a demo: choose a built-in hypothetical preset (e.g. 均衡对比 / Balanced comparison), then click **开始计算 / Run**. Results are simulated, not financial recommendations. The initial load uses external UI dependencies; use hypothetical inputs rather than real personal financial data.
+
 ## 功能
 
 - **Monte Carlo 模拟** - 500~5000 次随机路径，Box-Muller 正态分布
@@ -24,7 +32,7 @@
 - **危机压力测试** - 宏观状态机、7种预设情景
 - **高级分析** - 敏感性分析、目标求解
 
-## 快速开始
+## 本地运行 / Run locally
 
 1. Clone or download the repository.
 2. Start a local static server from the repository directory:
