@@ -8,6 +8,12 @@
 ![Chart.js](https://img.shields.io/badge/Chart.js-4.x-yellow)
 ![Monte Carlo](https://img.shields.io/badge/Monte%20Carlo-Simulation-red)
 
+**Family Weathy 2.1 — Household Finance Monte Carlo Simulator.** Explore hypothetical buy-vs-rent scenarios, mortgages, cash flows, portfolio allocations and stress tests in a browser. Results depend on assumptions and random paths, not guaranteed outcomes.
+
+> 仅供情景模拟与学习使用。模型、税费和利率预设可能已过时，结果不是个人投资、购房、税务或贷款建议。请独立核对实际规则与数据。
+
+> For educational scenario modeling only; this is not personalized financial, tax, mortgage or investment advice.
+
 ## 功能
 
 - **Monte Carlo 模拟** - 500~5000 次随机路径，Box-Muller 正态分布
@@ -20,11 +26,19 @@
 
 ## 快速开始
 
+1. Clone or download the repository.
+2. Start a local static server from the repository directory:
+
 ```bash
-open index_split_full_fixed_v9.html
-# 或
-python -m http.server 8080
+git clone https://github.com/blackkcold/Family-Weathy-2.1.git
+cd Family-Weathy-2.1
+python3 -m http.server 8080 --bind 127.0.0.1
 ```
+
+3. Open <http://127.0.0.1:8080/index_split_full_fixed_v9.html>.
+4. Select a built-in hypothetical scenario and click **开始计算 / Run**. No real personal financial information is needed to try the simulator.
+
+This is a browser application; first load may need network access for the external UI libraries referenced by the page.
 
 ## 文件
 
