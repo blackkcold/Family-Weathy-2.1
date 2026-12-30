@@ -101,6 +101,8 @@ This is a browser application; first load may need network access for the extern
 - 危机命中次数
 - 期末流动现金 / 公积金
 
-## License
+## 许可 / License
 
-MIT
+本项目自有代码、配置和文档采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)，`LicenseRef-MITNC-1.0`，属于源码可用（source-available）许可。第 2 节排除 Anthropic 及相关 Claude 系统和用途。此前在 MIT 声明下分发的版本仍保留原有授权；外部 Vue、Chart.js 等依赖、字体以及其他第三方材料继续适用各自许可。
+
+Project-owned code, configuration and documentation are now source-available under [MITNC-1.0](LICENSE). Earlier copies distributed under the MIT statement retain their prior grants. External Vue, Chart.js and other third-party materials remain under their own licenses.
